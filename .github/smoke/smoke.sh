@@ -40,6 +40,7 @@ for n in r.iter('node'):
     if n.get('resource-id')==sys.argv[1]: print(repr(n.get('text'))); break
 PY
 }
+hide_kb() { if adb shell dumpsys input_method | grep -q "mInputShown=true"; then adb shell input keyevent 4; sleep 1; log "keyboard hidden"; fi; }
 type_in() { tap_id "$1"; sleep 1; adb shell input text "$2"; sleep 1; log "typed into $1 -> $(text_of $1)"; }
 swipe_up() { adb shell input swipe 160 560 160 120 300; }
 
@@ -58,27 +59,30 @@ for mode in no yes; do
   adb shell am start -W -n $P/.ui.EditActivity >> $OUT/steps.txt 2>&1; sleep 3
   shot edit-new-$mode 1
   type_in gun_edit_name "Annem"
-  adb shell input keyevent 111; sleep 1
+  hide_kb
   type_in gun_edit_day "28"
+  hide_kb
   if [ $mode = yes ]; then tap_text "Ara"; else tap_text "Dec"; fi
   type_in gun_edit_year "1966"
-  adb shell input keyevent 111; sleep 1
+  hide_kb
   shot edit-filled-$mode 1
   log "preview: $(text_of gun_edit_preview)"
+  shot edit-preview-$mode 1
   tap_id gun_edit_save; shot list-$mode 3
   # a one-time exam date
   adb shell am start -W -n $P/.ui.EditActivity >> $OUT/steps.txt 2>&1; sleep 3
   if [ $mode = yes ]; then tap_text "📌  Diğer"; else tap_text "📌  Other"; fi
   type_in gun_edit_name "Exam"
-  adb shell input keyevent 111; sleep 1
+  hide_kb
   type_in gun_edit_day "15"
+  hide_kb
   if [ $mode = yes ]; then tap_text "Şub"; else tap_text "Feb"; fi
   tap_id gun_edit_yearly; sleep 1
   type_in gun_edit_year "2027"
-  adb shell input keyevent 111; sleep 1
+  hide_kb
   swipe_up; sleep 1
   type_in gun_edit_note "Matematik"
-  adb shell input keyevent 111; sleep 1
+  hide_kb
   shot edit-exam-$mode 1
   swipe_up; swipe_up
   tap_id gun_edit_save; sleep 3
@@ -88,10 +92,10 @@ for mode in no yes; do
   # search box (6+ days)
   adb shell input swipe 160 120 160 560 300; adb shell input swipe 160 120 160 560 300; sleep 1
   type_in gun_search "Ann"
-  adb shell input keyevent 111; shot search-$mode 2
+  hide_kb; shot search-$mode 2
   tap_id gun_search_clear; sleep 1
   # filter: birthdays
-  if [ $mode = yes ]; then tap_text "Doğum günü"; else tap_text "Birthdays"; fi
+  if [ $mode = yes ]; then tap_text "🎂  Doğum günleri"; else tap_text "🎂  Birthdays"; fi
   shot filter-$mode 2
   # open the birthday, then the delete dialog
   tap_id gun_day_title; shot edit-existing-$mode 3
@@ -105,7 +109,7 @@ for mode in no yes; do
   shot time-dialog-$mode 2
   type_in gun_set_time_hour "7"
   shot time-typed-$mode 1
-  adb shell input keyevent 4; sleep 1; adb shell input keyevent 4; sleep 1
+  hide_kb; tap_id gun_set_time_save; sleep 1; log "reminder row: $(dump; grep -o '07:00' smoke-out/ui.xml | head -1)"
   swipe_up; shot settings2-$mode 2; swipe_up; shot settings3-$mode 2
   adb shell am force-stop $P; sleep 2
 done

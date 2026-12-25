@@ -76,7 +76,7 @@
     <string name="gun_edit_day">Edit day</string>
     <string name="gun_save">Save</string>
     <string name="gun_saved">Saved</string>
-    <string name="gun_name_hint">Name, e.g. Mom or Our wedding</string>
+    <string name="gun_name_hint">Name, e.g. Mom</string>
     <string name="gun_section_kind">Type</string>
     <string name="gun_section_date">Date</string>
     <string name="gun_day_hint">Day</string>

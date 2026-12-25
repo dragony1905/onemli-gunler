@@ -42,8 +42,8 @@
     <string name="gun_next_up">Sıradaki</string>
     <string name="gun_today_celebrate">Bugün!</string>
     <string name="gun_filter_all">Tümü</string>
-    <string name="gun_filter_birthdays">Doğum günü</string>
-    <string name="gun_filter_anniversaries">Yıldönümü</string>
+    <string name="gun_filter_birthdays">Doğum günleri</string>
+    <string name="gun_filter_anniversaries">Yıldönümleri</string>
     <string name="gun_filter_other">Diğer</string>
     <string name="gun_section_today">Bugün</string>
     <string name="gun_section_week">Bu hafta</string>
@@ -71,7 +71,7 @@
     <string name="gun_edit_day">Günü düzenle</string>
     <string name="gun_save">Kaydet</string>
     <string name="gun_saved">Kaydedildi</string>
-    <string name="gun_name_hint">Ad, ör. Annem ya da Evlilik yıldönümümüz</string>
+    <string name="gun_name_hint">Ad, ör. Annem</string>
     <string name="gun_section_kind">Tür</string>
     <string name="gun_section_date">Tarih</string>
     <string name="gun_day_hint">Gün</string>

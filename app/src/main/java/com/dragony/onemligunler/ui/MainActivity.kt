@@ -54,7 +54,8 @@ class MainActivity : GunBaseActivity() {
     private lateinit var searchBox: View
     private lateinit var search: EditText
     private lateinit var searchClear: ImageView
-    private lateinit var filter: GunSegmentedControl
+    private lateinit var filter: View
+    private val filterChips = mutableListOf<TextView>()
     private lateinit var list: LinearLayout
     private lateinit var filterEmpty: View
     private lateinit var empty: View
@@ -147,19 +148,26 @@ class MainActivity : GunBaseActivity() {
         }
         empty.background = GunGlass.card(this, 28f)
 
-        filter.setSegments(
-            listOf(
-                getString(R.string.gun_filter_all),
-                getString(R.string.gun_filter_birthdays),
-                getString(R.string.gun_filter_anniversaries),
-                getString(R.string.gun_filter_other),
-            )
-        )
-        filter.setSelectedIndex(filterIndex)
-        filter.setOnSegmentSelectedListener { i ->
-            filterIndex = i
-            renderList()
+        val chipRow = findViewById<LinearLayout>(R.id.gun_filter_chips)
+        listOf(
+            getString(R.string.gun_filter_all),
+            "${GunKind.BIRTHDAY.emoji}  " + getString(R.string.gun_filter_birthdays),
+            "${GunKind.ANNIVERSARY.emoji}  " + getString(R.string.gun_filter_anniversaries),
+            "${GunKind.HOLIDAY.emoji}  " + getString(R.string.gun_filter_other),
+        ).forEachIndexed { i, label ->
+            val chip = GunChips.make(this, label, 38)
+            chip.layoutParams = LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, gunDp(38)).apply {
+                if (i > 0) marginStart = gunDp(8)
+            }
+            chip.setOnClickListener {
+                filterIndex = i
+                refreshFilterChips()
+                renderList()
+            }
+            filterChips += chip
+            chipRow.addView(chip)
         }
+        refreshFilterChips()
 
         search.addTextChangedListener(object : TextWatcher {
             override fun beforeTextChanged(s: CharSequence?, start: Int, count: Int, after: Int) {}
@@ -186,6 +194,9 @@ class MainActivity : GunBaseActivity() {
         super.onSaveInstanceState(outState)
         outState.putInt(K_FILTER, filterIndex)
     }
+
+    private fun refreshFilterChips() =
+        filterChips.forEachIndexed { i, c -> GunChips.style(c, i == filterIndex) }
 
     override fun onResume() {
         super.onResume()
