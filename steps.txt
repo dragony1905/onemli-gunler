@@ -1,0 +1,150 @@
+Success
+Starting: Intent { cmp=com.dragony.onemligunler/.ui.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.dragony.onemligunler/.ui.MainActivity
+TotalTime: 3089
+WaitTime: 3163
+Complete
+tap resource-id=com.dragony.onemligunler:id/gun_empty_presets at 160 460
+Starting: Intent { cmp=com.dragony.onemligunler/.ui.EditActivity }
+Status: ok
+LaunchState: WARM
+Activity: com.dragony.onemligunler/.ui.EditActivity
+TotalTime: 295
+WaitTime: 301
+Complete
+tap resource-id=com.dragony.onemligunler:id/gun_edit_name at 160 127
+typed into gun_edit_name -> 'Annem'
+keyboard hidden
+tap resource-id=com.dragony.onemligunler:id/gun_edit_day at 82 431
+typed into gun_edit_day -> '28'
+keyboard hidden
+tap text=Dec at 257 584
+tap resource-id=com.dragony.onemligunler:id/gun_edit_year at 213 431
+typed into gun_edit_year -> '1966'
+keyboard hidden
+preview: 
+tap resource-id=com.dragony.onemligunler:id/gun_edit_save at 260 54
+Starting: Intent { cmp=com.dragony.onemligunler/.ui.EditActivity }
+Status: ok
+LaunchState: WARM
+Activity: com.dragony.onemligunler/.ui.EditActivity
+TotalTime: 164
+WaitTime: 171
+Complete
+tap text=📌  Other at 66 322
+tap resource-id=com.dragony.onemligunler:id/gun_edit_name at 160 127
+typed into gun_edit_name -> 'Exam'
+keyboard hidden
+tap resource-id=com.dragony.onemligunler:id/gun_edit_day at 82 431
+typed into gun_edit_day -> '15'
+keyboard hidden
+tap text=Feb at 127 488
+tap resource-id=com.dragony.onemligunler:id/gun_edit_yearly at 260 637
+tap resource-id=com.dragony.onemligunler:id/gun_edit_year at 213 431
+typed into gun_edit_year -> '2027'
+keyboard hidden
+tap resource-id=com.dragony.onemligunler:id/gun_edit_note at 160 546
+typed into gun_edit_note -> 'Matematik'
+keyboard hidden
+tap resource-id=com.dragony.onemligunler:id/gun_edit_save at 260 54
+tap resource-id=com.dragony.onemligunler:id/gun_search at 178 299
+typed into gun_search -> 'Ann'
+keyboard hidden
+tap resource-id=com.dragony.onemligunler:id/gun_search_clear at 274 309
+tap text=🎂  Birthdays at 136 365
+tap resource-id=com.dragony.onemligunler:id/gun_day_title at 158 461
+tap resource-id=com.dragony.onemligunler:id/gun_edit_delete at 160 574
+Starting: Intent { cmp=com.dragony.onemligunler/.ui.SettingsActivity }
+Status: ok
+LaunchState: WARM
+Activity: com.dragony.onemligunler/.ui.SettingsActivity
+TotalTime: 354
+WaitTime: 361
+Complete
+tap text=Reminder time at 145 518
+tap resource-id=com.dragony.onemligunler:id/gun_set_time_hour at 105 422
+typed into gun_set_time_hour -> '7'
+keyboard hidden
+tap resource-id=com.dragony.onemligunler:id/gun_set_time_save at 218 497
+reminder row: 07:00
+Success
+Starting: Intent { cmp=com.dragony.onemligunler/.ui.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.dragony.onemligunler/.ui.MainActivity
+TotalTime: 1300
+WaitTime: 1307
+Complete
+tap resource-id=com.dragony.onemligunler:id/gun_empty_presets at 160 460
+Starting: Intent { cmp=com.dragony.onemligunler/.ui.EditActivity }
+Status: ok
+LaunchState: WARM
+Activity: com.dragony.onemligunler/.ui.EditActivity
+TotalTime: 304
+WaitTime: 308
+Complete
+tap resource-id=com.dragony.onemligunler:id/gun_edit_name at 160 127
+typed into gun_edit_name -> 'Annem'
+keyboard hidden
+tap resource-id=com.dragony.onemligunler:id/gun_edit_day at 82 431
+typed into gun_edit_day -> '28'
+keyboard hidden
+tap text=Ara at 257 584
+tap resource-id=com.dragony.onemligunler:id/gun_edit_year at 213 431
+typed into gun_edit_year -> '1966'
+keyboard hidden
+preview: 
+tap resource-id=com.dragony.onemligunler:id/gun_edit_save at 253 54
+Starting: Intent { cmp=com.dragony.onemligunler/.ui.EditActivity }
+Status: ok
+LaunchState: WARM
+Activity: com.dragony.onemligunler/.ui.EditActivity
+TotalTime: 135
+WaitTime: 138
+Complete
+tap text=📌  Diğer at 65 322
+tap resource-id=com.dragony.onemligunler:id/gun_edit_name at 160 127
+typed into gun_edit_name -> 'Exam'
+keyboard hidden
+tap resource-id=com.dragony.onemligunler:id/gun_edit_day at 82 431
+typed into gun_edit_day -> '15'
+keyboard hidden
+tap text=Şub at 127 488
+tap resource-id=com.dragony.onemligunler:id/gun_edit_yearly at 260 637
+tap resource-id=com.dragony.onemligunler:id/gun_edit_year at 213 431
+typed into gun_edit_year -> '2027'
+keyboard hidden
+tap resource-id=com.dragony.onemligunler:id/gun_edit_note at 160 546
+typed into gun_edit_note -> 'Matematik'
+keyboard hidden
+tap resource-id=com.dragony.onemligunler:id/gun_edit_save at 253 54
+tap resource-id=com.dragony.onemligunler:id/gun_search at 178 298
+typed into gun_search -> 'Ann'
+keyboard hidden
+tap resource-id=com.dragony.onemligunler:id/gun_search_clear at 274 298
+tap text=🎂  Doğum günleri at 174 354
+tap resource-id=com.dragony.onemligunler:id/gun_day_title at 158 461
+tap resource-id=com.dragony.onemligunler:id/gun_edit_delete at 160 574
+Starting: Intent { cmp=com.dragony.onemligunler/.ui.SettingsActivity }
+Status: ok
+LaunchState: WARM
+Activity: com.dragony.onemligunler/.ui.SettingsActivity
+TotalTime: 361
+WaitTime: 364
+Complete
+tap text=Hatırlatma saati at 145 518
+tap resource-id=com.dragony.onemligunler:id/gun_set_time_hour at 105 422
+typed into gun_set_time_hour -> '7'
+keyboard hidden
+tap resource-id=com.dragony.onemligunler:id/gun_set_time_save at 218 497
+reminder row: 07:00
+Starting: Intent { cmp=com.dragony.onemligunler/.ui.SettingsActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.dragony.onemligunler/.ui.SettingsActivity
+TotalTime: 1415
+WaitTime: 1418
+Complete
+tap text=Deneme bildirimi gönder at 165 608
