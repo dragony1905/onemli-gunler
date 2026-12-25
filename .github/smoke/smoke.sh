@@ -43,6 +43,7 @@ PY
 hide_kb() { if adb shell dumpsys input_method | grep -q "mInputShown=true"; then adb shell input keyevent 4; sleep 1; log "keyboard hidden"; fi; }
 type_in() { tap_id "$1"; sleep 1; adb shell input text "$2"; sleep 1; log "typed into $1 -> $(text_of $1)"; }
 swipe_up() { adb shell input swipe 160 560 160 120 300; }
+swipe_down() { adb shell input swipe 160 120 160 560 300; }
 
 pass=0
 for mode in no yes; do
@@ -84,7 +85,7 @@ for mode in no yes; do
   type_in gun_edit_note "Matematik"
   hide_kb
   shot edit-exam-$mode 1
-  swipe_up; swipe_up
+  swipe_down; swipe_down; swipe_down; sleep 1
   tap_id gun_edit_save; sleep 3
   adb shell input swipe 160 120 160 560 300
   shot list-top-$mode 2
